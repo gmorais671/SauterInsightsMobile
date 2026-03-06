@@ -9,3 +9,10 @@ val Pink80 = Color(0xFFEFB8C8)
 val Purple40 = Color(0xFF6650a4)
 val PurpleGrey40 = Color(0xFF625b71)
 val Pink40 = Color(0xFF7D5260)
+
+val SauterPurple = Color(0xFF7B1FA2) // Roxo dos botões
+val SauterPurpleLight = Color(0xFFBB86FC)
+val SauterBlack = Color(0xFF000000)
+val SauterWhite = Color(0xFFFFFFFF)
+val SauterGray = Color(0xFF121212)
+val SauterSurfaceVariant = Color(0xFF1E1E1E)
