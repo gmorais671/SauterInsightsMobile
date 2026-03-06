@@ -1,0 +1,29 @@
+{
+  "project_info": {
+    "project_number": "552973388356",
+    "project_id": "sauterinsightsmobile",
+    "storage_bucket": "sauterinsightsmobile.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:552973388356:android:19f2fa2765cb63bd258a11",
+        "android_client_info": {
+          "package_name": "com.sauter.insights"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyDTeRjjq_YDXxt-IvIHZ9DdfQGZh9dTh3c"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
